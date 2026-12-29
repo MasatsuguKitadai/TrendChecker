@@ -10,7 +10,7 @@ Ticker,Name,Open,High,Low,Close,GapText,GapRaw,Action_Fixed,Type_Fixed,Action_AT
 3407.T,ASAHI KASEI CORP,,,,,nan (nan%),,待機,IDLE,ストップ：nan円,HOLD_LONG
 3436.T,SUMCO CORPORATION,,,,,nan (nan%),,待機,IDLE,ストップ：nan円,HOLD_LONG
 3692.T,FFRI SECURITY INC,,,,,nan (nan%),,待機,IDLE,ストップ：nan円,HOLD_LONG
-3763.T,PRO-SHIP INC,,,,,nan (nan%),,待機,IDLE,ストップ：nan円,HOLD_LONG
+3763.T,PRO-SHIP INC,,,,,nan (nan%),,待機,IDLE,待機,IDLE
 3774.T,INTERNET INITIATIVE JAPAN INC,,,,,nan (nan%),,ストップ：4091.6円,HOLD_LONG,ストップ：nan円,HOLD_LONG
 3993.T,PKSHA TECHNOLOGY INC,,,,,nan (nan%),,待機,IDLE,待機,IDLE
 4183.T,MITSUI CHEMICALS INC,,,,,nan (nan%),,待機,IDLE,ストップ：nan円,HOLD_LONG
@@ -21,9 +21,9 @@ Ticker,Name,Open,High,Low,Close,GapText,GapRaw,Action_Fixed,Type_Fixed,Action_AT
 4425.T,KUDAN INC,,,,,nan (nan%),,待機,IDLE,ストップ：nan円,HOLD_LONG
 464A.T,QPS HOLDINGS INC,,,,,nan (nan%),,待機,IDLE,ストップ：nan円,HOLD_LONG
 4704.T,TREND MICRO INC,,,,,nan (nan%),,トレイル：7893.6円,HOLD_LONG,ストップ：nan円,HOLD_LONG
-4776.T,CYBOZU INC,,,,,nan (nan%),,待機,IDLE,保持（約定日）,HOLD_LONG
+4776.T,CYBOZU INC,,,,,nan (nan%),,待機,IDLE,ストップ：nan円,HOLD_LONG
 5201.T,AGC INC,,,,,nan (nan%),,待機,IDLE,ストップ：nan円,HOLD_LONG
-5332.T,TOTO LTD,,,,,nan (nan%),,待機,IDLE,待機,IDLE
+5332.T,TOTO LTD,,,,,nan (nan%),,待機,IDLE,保持（約定日）,HOLD_LONG
 5333.T,NGK CORP,,,,,nan (nan%),,待機,IDLE,ストップ：nan円,HOLD_LONG
 5393.T,NICHIAS CORP,,,,,nan (nan%),,待機,IDLE,ストップ：nan円,HOLD_LONG
 5803.T,FUJIKURA,,,,,nan (nan%),,待機,IDLE,ストップ：nan円,HOLD_LONG
@@ -64,7 +64,7 @@ Ticker,Name,Open,High,Low,Close,GapText,GapRaw,Action_Fixed,Type_Fixed,Action_AT
 7011.T,MITSUBISHI HEAVY INDUSTRIES,,,,,nan (nan%),,待機,IDLE,ストップ：nan円,HOLD_LONG
 7012.T,KAWASAKI HEAVY INDUSTRIES,,,,,nan (nan%),,待機,IDLE,ストップ：nan円,HOLD_LONG
 7013.T,IHI CORPORATION,,,,,nan (nan%),,待機,IDLE,ストップ：nan円,HOLD_LONG
-7182.T,JAPAN POST BANK CO LTD,,,,,nan (nan%),,待機,IDLE,保持（約定日）,HOLD_LONG
+7182.T,JAPAN POST BANK CO LTD,,,,,nan (nan%),,待機,IDLE,ストップ：nan円,HOLD_LONG
 7409.T,AEROEDGE CO LTD,,,,,nan (nan%),,待機,IDLE,ストップ：nan円,HOLD_LONG
 7453.T,RYOHIN KEIKAKU CO,,,,,nan (nan%),,待機,IDLE,待機,IDLE
 7711.T,SUKEGAWA ELECTRIC CO,,,,,nan (nan%),,待機,IDLE,ストップ：nan円,HOLD_LONG
@@ -76,6 +76,6 @@ Ticker,Name,Open,High,Low,Close,GapText,GapRaw,Action_Fixed,Type_Fixed,Action_AT
 8308.T,RESONA HOLDINGS,,,,,nan (nan%),,待機,IDLE,ストップ：nan円,HOLD_LONG
 8316.T,SUMITOMO MITSUI FINANCIAL GROUP,,,,,nan (nan%),,待機,IDLE,ストップ：nan円,HOLD_LONG
 8411.T,MIZUHO FINANCIAL GROUP,,,,,nan (nan%),,待機,IDLE,ストップ：nan円,HOLD_LONG
-8766.T,TOKIO MARINE HOLDINGS INC,,,,,nan (nan%),,保持（約定日）,HOLD_LONG,保持（約定日）,HOLD_LONG
+8766.T,TOKIO MARINE HOLDINGS INC,,,,,nan (nan%),,ストップ：553.8円,HOLD_LONG,ストップ：nan円,HOLD_LONG
 9412.T,SKY PERFECT JSAT CORPORATION,,,,,nan (nan%),,待機,IDLE,ストップ：nan円,HOLD_LONG
 9962.T,MISUMI GROUP INC,,,,,nan (nan%),,ストップ：3736.4円,HOLD_LONG,ストップ：nan円,HOLD_LONG
